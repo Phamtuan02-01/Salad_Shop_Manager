@@ -1,0 +1,55 @@
+Hướng Dẫn Chạy Dự Án PHP
+Chào mừng bạn đến với dự án PHP mẫu! File này hướng dẫn cách chạy dự án trên máy tính sử dụng XAMPP.
+Yêu Cầu
+
+Máy tính đã có XAMPP cài đặt và hoạt động (Apache và MySQL).
+Dự án đã được đặt trong thư mục C:\xampp\htdocs\myproject.
+
+Hướng Dẫn Chạy Dự Án
+Bước 1: Khởi động XAMPP
+
+Mở XAMPP Control Panel.
+Nhấn nút Start bên cạnh Apache để khởi động server web.
+(Tùy chọn) Nếu dự án sử dụng cơ sở dữ liệu, nhấn Start bên cạnh MySQL.
+Đảm bảo Apache (và MySQL nếu cần) hiển thị trạng thái màu xanh (Running).
+
+Bước 2: Kiểm tra cấu trúc dự án
+
+Đảm bảo thư mục dự án myproject nằm trong C:\xampp\htdocs\myproject.
+Kiểm tra các thư mục và file chính:
+index.php: File chính của dự án.
+assets/css/style.css: File định dạng giao diện.
+includes/: Chứa các file như header.php, footer.php.
+config/config.php: File cấu hình dự án.
+pages/: Chứa các trang như home.php, about.php, v.v.
+
+
+
+Bước 3: Truy cập dự án trên trình duyệt
+
+Mở trình duyệt web (Chrome, Firefox, v.v.).
+Gõ địa chỉ: http://localhost/myproject/index.php và nhấn Enter.
+Nếu cấu hình đúng, bạn sẽ thấy trang chủ của dự án với tiêu đề "My Project" và menu điều hướng.
+
+Bước 4: Kiểm tra lỗi (nếu có)
+
+Nếu trang không hiển thị:
+Kiểm tra xem Apache có đang chạy trong XAMPP Control Panel không.
+Đảm bảo file index.php tồn tại trong C:\xampp\htdocs\myproject.
+Kiểm tra cú pháp trong các file PHP và CSS.
+
+
+Nếu cần dùng cơ sở dữ liệu, đảm bảo MySQL đang chạy và file includes/db_connect.php được cấu hình đúng.
+
+Bước 5: Tùy chỉnh dự án
+
+Để chỉnh sửa giao diện, cập nhật file assets/css/style.css.
+Để thêm trang mới, tạo file PHP trong thư mục pages/.
+Để thêm chức năng, chỉnh sửa các file trong includes/functions.php hoặc thêm file PHP mới.
+
+Lưu Ý
+
+Đảm bảo tất cả file được lưu với encoding UTF-8 để tránh lỗi hiển thị tiếng Việt.
+Nếu gặp lỗi liên quan đến port (ví dụ: port 80 bị chiếm), bạn có thể thay đổi port trong file C:\xampp\apache\conf\httpd.conf.
+
+Chúc bạn thành công với dự án!

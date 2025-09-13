@@ -1,0 +1,9 @@
+# Bỏ qua các file/thư mục tạm của XAMPP
+/vendor/
+/.idea/
+*.log
+# Bỏ qua file cấu hình nhạy cảm
+config/config.php
+# Bỏ qua các file tạm
+*.tmp
+*.cache
